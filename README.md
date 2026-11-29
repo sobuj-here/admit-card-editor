@@ -1,4 +1,4 @@
-<div align="center">
+hi<div align="center">
 
 # 🪪 Uttara University Admit Card Generator & Editor
 **A standalone, 100% offline web application for dynamically generating, customizing, and printing official-format academic examination admit cards.**
@@ -76,7 +76,7 @@ It is hosted live on **[GitHub Pages](https://sobuj-here.github.io/admit-card-ed
 
 When printing or exporting to PDF via your browser's print dialog:
 - **Destination:** Save as PDF (or select your physical printer)
-- **Paper Size:** A4 (210 × 297 mm)
+- **Paper Size:** A5 (148 × 210 mm)
 - **Margins:** None / Default
 - **Scale:** Default (100%)
 - **Options:** Enable **"Background graphics"** for crisp borders and shaded headers.
