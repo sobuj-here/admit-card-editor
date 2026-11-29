@@ -17,7 +17,7 @@ hi<div align="center">
 
 <br/>
 
-👉 **Live URL:** **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/)**
+👉 **Live URL:** **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/admit_card_offline.html)**
 
 </div>
 
@@ -33,7 +33,7 @@ It is hosted live on **[GitHub Pages](https://sobuj-here.github.io/admit-card-ed
 
 ## ✨ Key Features
 
-- 🌐 **Live Web App**: Instantly accessible via **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/)**.
+- 🌐 **Live Web App**: Instantly accessible via **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/admit_card_offline.html)**.
 - ⚡ **100% Offline-First**: Runs entirely in your local web browser. Download the file and run it anywhere without internet.
 - 🎓 **Institutional Authenticity**: Recreates the official typography, header emblems, field arrangements, and signature blocks of Uttara University admit cards.
 - 📝 **Dynamic Enrolled Course Matrix**: Add, edit, or remove course rows on the fly with live recalculation of enrolled course lists.
@@ -60,7 +60,7 @@ It is hosted live on **[GitHub Pages](https://sobuj-here.github.io/admit-card-ed
 
 ### Option 1: Use the Live Web App (Fastest)
 1. Open the live GitHub Pages link:  
-   👉 **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/)**
+   👉 **[https://sobuj-here.github.io/admit-card-editor/](https://sobuj-here.github.io/admit-card-editor/admit_card_offline.html)**
 2. Fill out your student information, exam schedule, and courses.
 3. Click **"Set Time to Now"** or **"Default Sample"** if you want to see test data.
 4. Press `Ctrl + P` (or `Cmd + P` on Mac) to print directly or save as a high-resolution PDF.
